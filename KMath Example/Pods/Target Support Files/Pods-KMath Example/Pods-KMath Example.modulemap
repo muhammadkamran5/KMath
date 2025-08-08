@@ -1,0 +1,6 @@
+framework module Pods_KMath_Example {
+  umbrella header "Pods-KMath Example-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,6 @@
+framework module KMath {
+  umbrella header "KMath-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,20 @@
+# Uncomment the next line to define a global platform for your project
+# platform :ios, '9.0'
+
+target 'KMath Example' do
+  # Comment the next line if you don't want to use dynamic frameworks
+  use_frameworks!
+
+  # Pods for KMath Example
+
+  target 'KMath ExampleTests' do
+    inherit! :search_paths
+    # Pods for testing
+    pod 'KMath', :path => '../KMath'
+  end
+
+  target 'KMath ExampleUITests' do
+    # Pods for testing
+  end
+
+end

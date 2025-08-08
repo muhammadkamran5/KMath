@@ -1,0 +1,984 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		29C811DBEDEC021FDE4D060F471CD127 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		44FB724928820E839F503D4410D55A59 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		6510D04162923C7EFC8008392A591410 /* Pods-KMath Example-KMath ExampleUITests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = FC7E15A11C684E9E9A946A9E9B7EC99A /* Pods-KMath Example-KMath ExampleUITests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		65AB9E257841B5E8C20FCB9A8BA3A234 /* Pods-KMath Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 26C4D9B025F3664C079E985A9BEC6016 /* Pods-KMath Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		668238824112608202F22BEE0B0620EA /* Pods-KMath ExampleTests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = E66A63AB2C23A750B78EEF366E0FAE21 /* Pods-KMath ExampleTests-dummy.m */; };
+		71B22711A3644F2A58633E36B0447A4F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		81D4FB9216ABAAA290C33BCB4E03FF62 /* KMath-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F24AB468C008EC7C3B63651F71888F5E /* KMath-dummy.m */; };
+		A6B9370DEC29C60F439F142A81A5FFE7 /* Pods-KMath Example-KMath ExampleUITests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = E28C0B9D15A4F1C47E3CCDB2FA9F6195 /* Pods-KMath Example-KMath ExampleUITests-dummy.m */; };
+		AD373217C2FB640DE383C388D695F5A0 /* Pods-KMath ExampleTests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = D4FABF379D39C61CEFBA4E948BCA57E1 /* Pods-KMath ExampleTests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AE3B57C3F423A07F2895A51714A7EC45 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		B6437703CE728E359107157DFDCFA5ED /* KMath-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 609EA4A81C1E0EE01AC4A5F8F3FC20AE /* KMath-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		CED0C54694FA81D0D26753A4139D5215 /* Pods-KMath Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 270CC87F0F5E0B47D2F7FD5DE096E137 /* Pods-KMath Example-dummy.m */; };
+		DF48152B88DEADAB2DA1FEC5B647996C /* KMath.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27CB81CE960C1975775044CF2915F8C3 /* KMath.swift */; settings = {COMPILER_FLAGS = "-DOS_OBJECT_USE_OBJC=0"; }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		41C2FBDE7E0DC06FCC420674F0DB551A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E779EE226D9370841F11B195B0E66FC3;
+			remoteInfo = KMath;
+		};
+		80C2D90D4E552B6A7276E6709D564E17 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DAE848052621C4679AA9EDA0524D4CA2;
+			remoteInfo = "Pods-KMath Example";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		058207319194FF6965332549D27BD973 /* KMath.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = KMath.debug.xcconfig; sourceTree = "<group>"; };
+		080512BEBBE0342A01C3AB95324C5DCB /* KMath-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "KMath-prefix.pch"; sourceTree = "<group>"; };
+		08F274DF4C1E0E7ABFA08DCD83123FED /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		0D851856078FC12DCBCCAC8BF159DFFC /* Pods-KMath ExampleTests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-KMath ExampleTests-Info.plist"; sourceTree = "<group>"; };
+		0E9E5ECDBB7827E96E8D3F973A7E1C08 /* Pods-KMath Example-KMath ExampleUITests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-KMath Example-KMath ExampleUITests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		1782F5820C0F58DC9AB41EB36517B0DB /* Pods-KMath Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-KMath Example"; path = Pods_KMath_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		26C4D9B025F3664C079E985A9BEC6016 /* Pods-KMath Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-KMath Example-umbrella.h"; sourceTree = "<group>"; };
+		270CC87F0F5E0B47D2F7FD5DE096E137 /* Pods-KMath Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-KMath Example-dummy.m"; sourceTree = "<group>"; };
+		27CB81CE960C1975775044CF2915F8C3 /* KMath.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = KMath.swift; path = KMath/KMath.swift; sourceTree = "<group>"; };
+		329AACC1402FA1D67B557009F4E3B31F /* Pods-KMath Example-KMath ExampleUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-KMath Example-KMath ExampleUITests.release.xcconfig"; sourceTree = "<group>"; };
+		3612791BF4441274DA2C2CB60215EFD5 /* Pods-KMath Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-KMath Example.release.xcconfig"; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3D086D970DD001123D47804EDED03071 /* KMath.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = KMath.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		40EA210699EE4219D65F499114E2DA44 /* Pods-KMath ExampleTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-KMath ExampleTests.release.xcconfig"; sourceTree = "<group>"; };
+		44E31D841FCFDC995E90573B606EFA1B /* Pods-KMath ExampleTests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-KMath ExampleTests"; path = Pods_KMath_ExampleTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		471F3B0B913EB2A40325A612D01EA716 /* Pods-KMath Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-KMath Example.modulemap"; sourceTree = "<group>"; };
+		4D978005C93021AF6F56427A4B5D3DCE /* KMath.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = KMath.release.xcconfig; sourceTree = "<group>"; };
+		4E1BF3F87A08D913503886004356EBC6 /* Pods-KMath ExampleTests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-KMath ExampleTests-acknowledgements.plist"; sourceTree = "<group>"; };
+		4F070C3C90C34143CBB359522B26205C /* Pods-KMath Example-KMath ExampleUITests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-KMath Example-KMath ExampleUITests-acknowledgements.plist"; sourceTree = "<group>"; };
+		609EA4A81C1E0EE01AC4A5F8F3FC20AE /* KMath-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "KMath-umbrella.h"; sourceTree = "<group>"; };
+		64EC2041F3E51A9AB47BAE73C81649B4 /* Pods-KMath ExampleTests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-KMath ExampleTests.modulemap"; sourceTree = "<group>"; };
+		7E097B424642124D7334FF3AFF054EF7 /* KMath-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "KMath-Info.plist"; sourceTree = "<group>"; };
+		9D0F7E0106B5DE87E275D7FE1940AFB1 /* Pods-KMath Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-KMath Example-Info.plist"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A4D0C199DB229B5502601B2553D70D1B /* Pods-KMath Example-KMath ExampleUITests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-KMath Example-KMath ExampleUITests"; path = Pods_KMath_Example_KMath_ExampleUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC00F38F75700AF53E38984AA032E61B /* Pods-KMath Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-KMath Example.debug.xcconfig"; sourceTree = "<group>"; };
+		C31FF8303B5A95AADA683C23F8046E91 /* KMath */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = KMath; path = KMath.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		CBBA1D884172A385C3E4BBF88ADDA8B8 /* Pods-KMath ExampleTests-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-KMath ExampleTests-frameworks.sh"; sourceTree = "<group>"; };
+		CC8B833C94395267E290C8B379253846 /* Pods-KMath Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-KMath Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		D4FABF379D39C61CEFBA4E948BCA57E1 /* Pods-KMath ExampleTests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-KMath ExampleTests-umbrella.h"; sourceTree = "<group>"; };
+		D95715B23DC128BAC2D87245511D89CE /* Pods-KMath ExampleTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-KMath ExampleTests.debug.xcconfig"; sourceTree = "<group>"; };
+		D95B4401DD0E105F749BCE12D8E07808 /* Pods-KMath Example-KMath ExampleUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-KMath Example-KMath ExampleUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		E28C0B9D15A4F1C47E3CCDB2FA9F6195 /* Pods-KMath Example-KMath ExampleUITests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-KMath Example-KMath ExampleUITests-dummy.m"; sourceTree = "<group>"; };
+		E558D3F54FB23EE854E7D4B84B059ADD /* Pods-KMath Example-KMath ExampleUITests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-KMath Example-KMath ExampleUITests.modulemap"; sourceTree = "<group>"; };
+		E66A63AB2C23A750B78EEF366E0FAE21 /* Pods-KMath ExampleTests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-KMath ExampleTests-dummy.m"; sourceTree = "<group>"; };
+		EB801D6513210C6DC73F204ECF7F0DF4 /* Pods-KMath ExampleTests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-KMath ExampleTests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		EE1429D502B5B71B75405E97BA937115 /* Pods-KMath Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-KMath Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		EFDAD0E533AE931310CFADF8AE6E5B80 /* KMath.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = KMath.modulemap; sourceTree = "<group>"; };
+		F24AB468C008EC7C3B63651F71888F5E /* KMath-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "KMath-dummy.m"; sourceTree = "<group>"; };
+		FC7E15A11C684E9E9A946A9E9B7EC99A /* Pods-KMath Example-KMath ExampleUITests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-KMath Example-KMath ExampleUITests-umbrella.h"; sourceTree = "<group>"; };
+		FD30D83977DB1119ECE9568135808571 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		FD5CD81A2DA021F138422B762211F0A8 /* Pods-KMath Example-KMath ExampleUITests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-KMath Example-KMath ExampleUITests-Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		18C1088944FB799E8285491328254B14 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44FB724928820E839F503D4410D55A59 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46C8CDB76F4E77EE99FE5B9FA1F02CB2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				29C811DBEDEC021FDE4D060F471CD127 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		87DE9C58EDBA975C451F0E18E3B805DC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				71B22711A3644F2A58633E36B0447A4F /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C284B9CF96ECB89E9C0374B27146A41C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AE3B57C3F423A07F2895A51714A7EC45 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A6634866A994CF9B086D8E47E31E1A2 /* Pods-KMath Example-KMath ExampleUITests */ = {
+			isa = PBXGroup;
+			children = (
+				E558D3F54FB23EE854E7D4B84B059ADD /* Pods-KMath Example-KMath ExampleUITests.modulemap */,
+				0E9E5ECDBB7827E96E8D3F973A7E1C08 /* Pods-KMath Example-KMath ExampleUITests-acknowledgements.markdown */,
+				4F070C3C90C34143CBB359522B26205C /* Pods-KMath Example-KMath ExampleUITests-acknowledgements.plist */,
+				E28C0B9D15A4F1C47E3CCDB2FA9F6195 /* Pods-KMath Example-KMath ExampleUITests-dummy.m */,
+				FD5CD81A2DA021F138422B762211F0A8 /* Pods-KMath Example-KMath ExampleUITests-Info.plist */,
+				FC7E15A11C684E9E9A946A9E9B7EC99A /* Pods-KMath Example-KMath ExampleUITests-umbrella.h */,
+				D95B4401DD0E105F749BCE12D8E07808 /* Pods-KMath Example-KMath ExampleUITests.debug.xcconfig */,
+				329AACC1402FA1D67B557009F4E3B31F /* Pods-KMath Example-KMath ExampleUITests.release.xcconfig */,
+			);
+			name = "Pods-KMath Example-KMath ExampleUITests";
+			path = "Target Support Files/Pods-KMath Example-KMath ExampleUITests";
+			sourceTree = "<group>";
+		};
+		27DADFF4621FE596499ADD4641F0B874 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				7E779F40D7F678AC5C3F28B16204ABE5 /* KMath */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		525718B6D2CB7632D9EBC26EA077BF97 /* Pods-KMath Example */ = {
+			isa = PBXGroup;
+			children = (
+				471F3B0B913EB2A40325A612D01EA716 /* Pods-KMath Example.modulemap */,
+				CC8B833C94395267E290C8B379253846 /* Pods-KMath Example-acknowledgements.markdown */,
+				EE1429D502B5B71B75405E97BA937115 /* Pods-KMath Example-acknowledgements.plist */,
+				270CC87F0F5E0B47D2F7FD5DE096E137 /* Pods-KMath Example-dummy.m */,
+				9D0F7E0106B5DE87E275D7FE1940AFB1 /* Pods-KMath Example-Info.plist */,
+				26C4D9B025F3664C079E985A9BEC6016 /* Pods-KMath Example-umbrella.h */,
+				BC00F38F75700AF53E38984AA032E61B /* Pods-KMath Example.debug.xcconfig */,
+				3612791BF4441274DA2C2CB60215EFD5 /* Pods-KMath Example.release.xcconfig */,
+			);
+			name = "Pods-KMath Example";
+			path = "Target Support Files/Pods-KMath Example";
+			sourceTree = "<group>";
+		};
+		5D41687A712442F904752FD04FD70F7B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C31FF8303B5A95AADA683C23F8046E91 /* KMath */,
+				1782F5820C0F58DC9AB41EB36517B0DB /* Pods-KMath Example */,
+				A4D0C199DB229B5502601B2553D70D1B /* Pods-KMath Example-KMath ExampleUITests */,
+				44E31D841FCFDC995E90573B606EFA1B /* Pods-KMath ExampleTests */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7E779F40D7F678AC5C3F28B16204ABE5 /* KMath */ = {
+			isa = PBXGroup;
+			children = (
+				27CB81CE960C1975775044CF2915F8C3 /* KMath.swift */,
+				E7029D718542C8557D568FA1A519E551 /* Pod */,
+				C1027AB7BA8C6F08F10F54E706D3C01F /* Support Files */,
+			);
+			name = KMath;
+			path = ../../KMath;
+			sourceTree = "<group>";
+		};
+		82B7B76442BBD46273C84E4EBC3FFBDF /* Pods-KMath ExampleTests */ = {
+			isa = PBXGroup;
+			children = (
+				64EC2041F3E51A9AB47BAE73C81649B4 /* Pods-KMath ExampleTests.modulemap */,
+				EB801D6513210C6DC73F204ECF7F0DF4 /* Pods-KMath ExampleTests-acknowledgements.markdown */,
+				4E1BF3F87A08D913503886004356EBC6 /* Pods-KMath ExampleTests-acknowledgements.plist */,
+				E66A63AB2C23A750B78EEF366E0FAE21 /* Pods-KMath ExampleTests-dummy.m */,
+				CBBA1D884172A385C3E4BBF88ADDA8B8 /* Pods-KMath ExampleTests-frameworks.sh */,
+				0D851856078FC12DCBCCAC8BF159DFFC /* Pods-KMath ExampleTests-Info.plist */,
+				D4FABF379D39C61CEFBA4E948BCA57E1 /* Pods-KMath ExampleTests-umbrella.h */,
+				D95715B23DC128BAC2D87245511D89CE /* Pods-KMath ExampleTests.debug.xcconfig */,
+				40EA210699EE4219D65F499114E2DA44 /* Pods-KMath ExampleTests.release.xcconfig */,
+			);
+			name = "Pods-KMath ExampleTests";
+			path = "Target Support Files/Pods-KMath ExampleTests";
+			sourceTree = "<group>";
+		};
+		C1027AB7BA8C6F08F10F54E706D3C01F /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				EFDAD0E533AE931310CFADF8AE6E5B80 /* KMath.modulemap */,
+				F24AB468C008EC7C3B63651F71888F5E /* KMath-dummy.m */,
+				7E097B424642124D7334FF3AFF054EF7 /* KMath-Info.plist */,
+				080512BEBBE0342A01C3AB95324C5DCB /* KMath-prefix.pch */,
+				609EA4A81C1E0EE01AC4A5F8F3FC20AE /* KMath-umbrella.h */,
+				058207319194FF6965332549D27BD973 /* KMath.debug.xcconfig */,
+				4D978005C93021AF6F56427A4B5D3DCE /* KMath.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../KMath Example/Pods/Target Support Files/KMath";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				27DADFF4621FE596499ADD4641F0B874 /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				5D41687A712442F904752FD04FD70F7B /* Products */,
+				FC8EEBBEFBCFEC951A21E7296ABD9E51 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		E7029D718542C8557D568FA1A519E551 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				3D086D970DD001123D47804EDED03071 /* KMath.podspec */,
+				08F274DF4C1E0E7ABFA08DCD83123FED /* LICENSE */,
+				FD30D83977DB1119ECE9568135808571 /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		FC8EEBBEFBCFEC951A21E7296ABD9E51 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				525718B6D2CB7632D9EBC26EA077BF97 /* Pods-KMath Example */,
+				1A6634866A994CF9B086D8E47E31E1A2 /* Pods-KMath Example-KMath ExampleUITests */,
+				82B7B76442BBD46273C84E4EBC3FFBDF /* Pods-KMath ExampleTests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		5DCFD77FCEBE81FB6A308ABA8DA20684 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD373217C2FB640DE383C388D695F5A0 /* Pods-KMath ExampleTests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7FFF7AA5EF49B0C0E4F6B604634C1279 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				65AB9E257841B5E8C20FCB9A8BA3A234 /* Pods-KMath Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A3E81234F559BD6283C04D8577BB95AE /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B6437703CE728E359107157DFDCFA5ED /* KMath-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C947F62935F857FEC28C8D34E2E38D25 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6510D04162923C7EFC8008392A591410 /* Pods-KMath Example-KMath ExampleUITests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		01D2F634A40E9A24746E90F31179E6A9 /* Pods-KMath Example-KMath ExampleUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9A3014DD8C7B4F2797D2D1D5C04A61F6 /* Build configuration list for PBXNativeTarget "Pods-KMath Example-KMath ExampleUITests" */;
+			buildPhases = (
+				C947F62935F857FEC28C8D34E2E38D25 /* Headers */,
+				3CF9D4C514D68E845D98386BA2083519 /* Sources */,
+				C284B9CF96ECB89E9C0374B27146A41C /* Frameworks */,
+				D31D349DD35533C2B67A87318FF64928 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Pods-KMath Example-KMath ExampleUITests";
+			productName = Pods_KMath_Example_KMath_ExampleUITests;
+			productReference = A4D0C199DB229B5502601B2553D70D1B /* Pods-KMath Example-KMath ExampleUITests */;
+			productType = "com.apple.product-type.framework";
+		};
+		8BA4B3A63E6624216D7F03081840B43A /* Pods-KMath ExampleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 09F3A0752DACB6CABA6F898A90799F25 /* Build configuration list for PBXNativeTarget "Pods-KMath ExampleTests" */;
+			buildPhases = (
+				5DCFD77FCEBE81FB6A308ABA8DA20684 /* Headers */,
+				F3B04BA482FF903A5C4B8E246AAE6891 /* Sources */,
+				18C1088944FB799E8285491328254B14 /* Frameworks */,
+				638CEBC269A2A904530E155DBD923310 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7E957BEF9A4E5F545723D98306C71BD2 /* PBXTargetDependency */,
+				A9363C4BB67CD0F912D1B677DA887AA9 /* PBXTargetDependency */,
+			);
+			name = "Pods-KMath ExampleTests";
+			productName = Pods_KMath_ExampleTests;
+			productReference = 44E31D841FCFDC995E90573B606EFA1B /* Pods-KMath ExampleTests */;
+			productType = "com.apple.product-type.framework";
+		};
+		DAE848052621C4679AA9EDA0524D4CA2 /* Pods-KMath Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6F43B4C36B21312E35B7E4958B83FA3D /* Build configuration list for PBXNativeTarget "Pods-KMath Example" */;
+			buildPhases = (
+				7FFF7AA5EF49B0C0E4F6B604634C1279 /* Headers */,
+				DA53F77F981BF4E79E26C70AE5FAE7DF /* Sources */,
+				87DE9C58EDBA975C451F0E18E3B805DC /* Frameworks */,
+				285DDF669C84019D647A006976280C95 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Pods-KMath Example";
+			productName = Pods_KMath_Example;
+			productReference = 1782F5820C0F58DC9AB41EB36517B0DB /* Pods-KMath Example */;
+			productType = "com.apple.product-type.framework";
+		};
+		E779EE226D9370841F11B195B0E66FC3 /* KMath */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 92432C0A897020FD44276FF6FD837B20 /* Build configuration list for PBXNativeTarget "KMath" */;
+			buildPhases = (
+				A3E81234F559BD6283C04D8577BB95AE /* Headers */,
+				62E5EC1ED9E5A361EE65DED3CD761AE6 /* Sources */,
+				46C8CDB76F4E77EE99FE5B9FA1F02CB2 /* Frameworks */,
+				93988AD020371A5A151FDF7BD9902996 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = KMath;
+			productName = KMath;
+			productReference = C31FF8303B5A95AADA683C23F8046E91 /* KMath */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5D41687A712442F904752FD04FD70F7B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E779EE226D9370841F11B195B0E66FC3 /* KMath */,
+				DAE848052621C4679AA9EDA0524D4CA2 /* Pods-KMath Example */,
+				01D2F634A40E9A24746E90F31179E6A9 /* Pods-KMath Example-KMath ExampleUITests */,
+				8BA4B3A63E6624216D7F03081840B43A /* Pods-KMath ExampleTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		285DDF669C84019D647A006976280C95 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		638CEBC269A2A904530E155DBD923310 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		93988AD020371A5A151FDF7BD9902996 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D31D349DD35533C2B67A87318FF64928 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3CF9D4C514D68E845D98386BA2083519 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A6B9370DEC29C60F439F142A81A5FFE7 /* Pods-KMath Example-KMath ExampleUITests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		62E5EC1ED9E5A361EE65DED3CD761AE6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF48152B88DEADAB2DA1FEC5B647996C /* KMath.swift in Sources */,
+				81D4FB9216ABAAA290C33BCB4E03FF62 /* KMath-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DA53F77F981BF4E79E26C70AE5FAE7DF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CED0C54694FA81D0D26753A4139D5215 /* Pods-KMath Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F3B04BA482FF903A5C4B8E246AAE6891 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				668238824112608202F22BEE0B0620EA /* Pods-KMath ExampleTests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7E957BEF9A4E5F545723D98306C71BD2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = KMath;
+			target = E779EE226D9370841F11B195B0E66FC3 /* KMath */;
+			targetProxy = 41C2FBDE7E0DC06FCC420674F0DB551A /* PBXContainerItemProxy */;
+		};
+		A9363C4BB67CD0F912D1B677DA887AA9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-KMath Example";
+			target = DAE848052621C4679AA9EDA0524D4CA2 /* Pods-KMath Example */;
+			targetProxy = 80C2D90D4E552B6A7276E6709D564E17 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		02200470F49DD79E739881BAA6EB967E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 329AACC1402FA1D67B557009F4E3B31F /* Pods-KMath Example-KMath ExampleUITests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-KMath Example-KMath ExampleUITests/Pods-KMath Example-KMath ExampleUITests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-KMath Example-KMath ExampleUITests/Pods-KMath Example-KMath ExampleUITests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		1902205988656B891A3EFA707FD0A02F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D95B4401DD0E105F749BCE12D8E07808 /* Pods-KMath Example-KMath ExampleUITests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-KMath Example-KMath ExampleUITests/Pods-KMath Example-KMath ExampleUITests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-KMath Example-KMath ExampleUITests/Pods-KMath Example-KMath ExampleUITests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		25EB3D6B4EE84FDACAB35BC606A2A0F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4D978005C93021AF6F56427A4B5D3DCE /* KMath.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/KMath/KMath-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/KMath/KMath-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/KMath/KMath.modulemap";
+				PRODUCT_MODULE_NAME = KMath;
+				PRODUCT_NAME = KMath;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		7DFD284AEA2267706DC0DD8115290E90 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D95715B23DC128BAC2D87245511D89CE /* Pods-KMath ExampleTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-KMath ExampleTests/Pods-KMath ExampleTests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-KMath ExampleTests/Pods-KMath ExampleTests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		A0B390D189AA9D85BB9A81BDBBC5422A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 058207319194FF6965332549D27BD973 /* KMath.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/KMath/KMath-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/KMath/KMath-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/KMath/KMath.modulemap";
+				PRODUCT_MODULE_NAME = KMath;
+				PRODUCT_NAME = KMath;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		A3CA710B05DD0D38FF0C61760F3B99FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		C477FB2C25092E01D91BEFF908CA65C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3612791BF4441274DA2C2CB60215EFD5 /* Pods-KMath Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-KMath Example/Pods-KMath Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-KMath Example/Pods-KMath Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		C9421AB4589C4AB4F8F238CA86599C1E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BC00F38F75700AF53E38984AA032E61B /* Pods-KMath Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-KMath Example/Pods-KMath Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-KMath Example/Pods-KMath Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		E2364721D6682F8B9E80045232309A09 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		F624DC00EC925A1AFD6CBFCE73116BAA /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 40EA210699EE4219D65F499114E2DA44 /* Pods-KMath ExampleTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-KMath ExampleTests/Pods-KMath ExampleTests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-KMath ExampleTests/Pods-KMath ExampleTests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		09F3A0752DACB6CABA6F898A90799F25 /* Build configuration list for PBXNativeTarget "Pods-KMath ExampleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7DFD284AEA2267706DC0DD8115290E90 /* Debug */,
+				F624DC00EC925A1AFD6CBFCE73116BAA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A3CA710B05DD0D38FF0C61760F3B99FB /* Debug */,
+				E2364721D6682F8B9E80045232309A09 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6F43B4C36B21312E35B7E4958B83FA3D /* Build configuration list for PBXNativeTarget "Pods-KMath Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C9421AB4589C4AB4F8F238CA86599C1E /* Debug */,
+				C477FB2C25092E01D91BEFF908CA65C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		92432C0A897020FD44276FF6FD837B20 /* Build configuration list for PBXNativeTarget "KMath" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0B390D189AA9D85BB9A81BDBBC5422A /* Debug */,
+				25EB3D6B4EE84FDACAB35BC606A2A0F1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9A3014DD8C7B4F2797D2D1D5C04A61F6 /* Build configuration list for PBXNativeTarget "Pods-KMath Example-KMath ExampleUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1902205988656B891A3EFA707FD0A02F /* Debug */,
+				02200470F49DD79E739881BAA6EB967E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

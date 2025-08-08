@@ -1,0 +1,16 @@
+PODS:
+  - KMath (0.0.1)
+
+DEPENDENCIES:
+  - KMath (from `../KMath`)
+
+EXTERNAL SOURCES:
+  KMath:
+    :path: "../KMath"
+
+SPEC CHECKSUMS:
+  KMath: 250fe36789e5cc268eb0c2b4f75785fe0e12e00b
+
+PODFILE CHECKSUM: c77853919c5b0f30053749e46b953d35bb7aed7c
+
+COCOAPODS: 1.16.2
